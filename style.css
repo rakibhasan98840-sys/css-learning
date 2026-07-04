@@ -1,0 +1,22 @@
+h1{
+    color: #df0850;
+    text-align: center;
+}
+nav{
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+nav a{
+    margin-right: 20px;
+    text-decoration: none;
+    color: #5e09e7f9;
+}
+main{
+    padding: 20px;
+}
+section{
+    margin-bottom: 20px;
+}
+*{
+    box-sizing: border-box;
+}

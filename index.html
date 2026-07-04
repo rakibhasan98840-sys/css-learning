@@ -1,14 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Learning CSS</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <!-- It is inline css  -->
-    <h1 style="color: blue; text-align: center;">Welcome to Learning CSS</h1>
-    
+    <header>
+        <h1>Welcome to Learning CSS</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+    <main>
+
+        <section>
+            <h2>Main Content</h2>
+            <p>This is the main content area. lorem ipsum dolor sit amet, consectetur adipiscing elit.lorem ipsum dolor
+                sit amet, consectetur adipiscing elit.</p>
+        </section>
+        <!-- <section>
+            <h2>video and image section</h2>
+            <video width="320" height="240" controls>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+        </section> -->
+        <section>
+            <form>
+                <h2>Contact Form</h2>
+                <label for="name">Name:</label>
+                <input placeholder="Your Name" type="text" id="name" name="name"><br><br>
+                <label for="email">Email:</label>
+                <input placeholder="Your Email" type="email" id="email" name="email"><br><br>
+                <label for="password">Password:</label>
+                <input placeholder="Your Password" type="password" id="password" name="password"><br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Learning CSS. All rights reserved.</p>
+    </footer>
+
 </body>
+
 </html>
